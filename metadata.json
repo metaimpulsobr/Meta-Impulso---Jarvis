@@ -1,0 +1,6 @@
+{
+  "name": "OpenJarvis Control Center & Setup Guide",
+  "description": "Interactive HUD, local AI terminal simulator, setup wizard and configurator for OpenJarvis with Ollama, Portuguese TTS, and voice control.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
